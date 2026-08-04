@@ -1,0 +1,37 @@
+# Project Leeuwenwachter - TODO
+
+## Sprint 1 - Puzzle Controller
+
+### Project
+- [x] GitHub repository aangemaakt
+- [x] GitHub Desktop geïnstalleerd
+- [x] PlatformIO geïnstalleerd
+- [x] Basis mappenstructuur gemaakt
+
+### Hardware
+- [ ] Definitieve onderdelenlijst (BOM)
+- [ ] Componenten controleren (wat is al aanwezig?)
+- [ ] Elektrisch schema tekenen
+- [ ] Perfboard-layout ontwerpen
+- [ ] Prototype opbouwen
+
+### Software
+- [ ] PlatformIO-project aanmaken
+- [ ] Zelftest programmeren
+- [ ] LED-test
+- [ ] DFPlayer-test
+- [ ] Piezo-test
+- [ ] Solenoid-test
+- [ ] Complete systeemtest
+
+### Mechanica
+- [ ] Afmetingen elektronica vastleggen
+- [ ] Solenoid kiezen
+- [ ] Bevestigingspunten ontwerpen
+
+### Fase 2 - Leeuwenwachter
+- [ ] OpenSCAD-ontwerp
+- [ ] Deurklopper
+- [ ] Petlinghouder
+- [ ] Behuizing
+- [ ] Eindmontage
