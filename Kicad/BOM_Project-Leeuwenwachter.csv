@@ -1,0 +1,27 @@
+Referenties,Aantal,Waarde,Footprint,Symbool,Status / opmerking
+C1,1,C,,Device:C,Waarde en footprint nog vastleggen
+C2; C10; C11; C13,4,10uF,,Device:C_Polarized,Footprint nog vastleggen
+C12; C14; C15; C16; C17; C18; C19; C20; C21; C22; C23,11,100nF,,Device:C,Footprint nog vastleggen
+D1,1,SS14,Diode_SMD:D_SMA,Diode:SS14,Ingangsbeveiliging
+D2,1,SMBJ5.0A,,Device:D_Zener,TVS-beveiliging; footprint nog vastleggen
+D3; D4,2,1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Diode:1N4148,Controleer toepassing en THT-footprint voor PCB
+D7,1,1N5819WS,Diode_SMD:D_SOD-323,Diode:1N5819WS,Vrijloopdiode volgens huidig schema
+F1,1,Polyfuse,,Device:Polyfuse,Specificatie en footprint nog vastleggen
+J1,1,USB_C_Receptacle_USB2.0_16P,,Connector:USB_C_Receptacle_USB2.0_16P,USB-C-voedingsingang; footprint nog vastleggen
+J2,1,Conn_01x06_Socket,,Connector:Conn_01x06_Socket,Service/programmeerconnector; footprint nog vastleggen
+L1,1,ElectromagneticActor,,Device:ElectromagneticActor,Exacte 5V-solenoïde en footprint nog kiezen
+LS1,1,Speaker,,Device:Speaker,Speaker en connector/footprint nog vastleggen
+Led1; Led2; Led3; Led4; Led5; Led6; Led7; Led8; Led9; Led10,10,WS2812B,LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,LED:WS2812B,10 stuks
+Q1,1,AO3400A,Package_TO_SOT_SMD:SOT-23,Transistor_FET:AO3400A,MOSFET voor elektromagneet
+R3; R4,2,10K,,Device:R,Footprint nog vastleggen
+R13; R14,2,5.1K,,Device:R,USB-C CC-weerstanden; footprint nog vastleggen
+R16; R17,2,1K,,Device:R,Footprint nog vastleggen
+R18,1,100 Ohm,,Device:R,Footprint nog vastleggen
+R19; R21,2,100K,,Device:R,Footprint nog vastleggen
+R22,1,1m,,Device:R,Controleer: waarde staat letterlijk als 1m in schema
+S2,1,SW_Reed,,Switch:SW_Reed,Reedcontact; footprint nog vastleggen
+U1,1,ESP32-WROOM-32,RF_Module:ESP32-WROOM-32,RF_Module:ESP32-WROOM-32,38-pin module
+U2,1,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,Regulator_Linear:AMS1117-3.3,3.3V-regelaar
+U3DFPlayer1,1,U3,,KiCad_github:DFPlayerMini,DFPlayer Mini; referentie/waarde nog netter annoteren
+U4,1,ER_OLEDM0.91_1x-I2C,Display:ER_OLEDM0.91_1x-I2C,Display_Graphic:ER_OLEDM0.91_1x-I2C,0.91 inch I2C OLED
+Y1,1,Crystal_GND24_Small,,Device:Crystal_GND24_Small,Specificatie en footprint nog vastleggen
