@@ -9,25 +9,25 @@
 - [x] Basis mappenstructuur gemaakt
 
 ### Hardware
-- [ ] Definitieve onderdelenlijst (BOM)
+- [x] Definitieve onderdelenlijst (BOM)
 - [ ] Componenten controleren (wat is al aanwezig?)
 - [ ] Elektrisch schema tekenen
-- [ ] Perfboard-layout ontwerpen
 - [ ] Prototype opbouwen
 
 ### Software
-- [ ] PlatformIO-project aanmaken
+- [x] PlatformIO-project aanmaken
 - [ ] Zelftest programmeren
 - [ ] LED-test
 - [ ] DFPlayer-test
 - [ ] Piezo-test
-- [ ] Solenoid-test
+- [x] Solenoid
 - [ ] Complete systeemtest
 
 ### Mechanica
-- [ ] Afmetingen elektronica vastleggen
-- [ ] Solenoid kiezen
+- [x] Afmetingen elektronica vastleggen
+- [x] Solenoid is gekozen
 - [ ] Bevestigingspunten ontwerpen
+- [x] PCB → ontworpen én besteld
 
 ### Fase 2 - Leeuwenwachter
 - [ ] OpenSCAD-ontwerp

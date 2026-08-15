@@ -1,0 +1,77 @@
+POWERBANK AANGESLOTEN
+        ↓
+ESP32-C3 start
+        ↓
+OLED: "PROJECT LEEUWENWACHTER"
+        ↓
+LED's/ogen initialiseren
+        ↓
+DFPlayer initialiseert
+        ↓
+Korte starttoon
+        ↓
+OLED: "TIK DE CODE"
+        ↓
+Wachten op tikken
+OLED	Wat staat er tijdens opstarten, wachten, fout en goed
+Leeuwenogen	Welke kleur/animatie in welke toestand
+Speaker	Welk geluidsbestand wordt afgespeeld en wanneer
+Piezosensor	Hoe wordt een tik herkend
+Rode LED	Wat betekent rood
+Groene LED	Wat betekent groen
+Code	Welke code moet worden getikt
+Solenoid	Wanneer wordt de vergrendeling vrijgegeven
+Foutieve code	Wat gebeurt er en hoe kan opnieuw worden geprobeerd
+Powerbank	Wat gebeurt er direct na inschakelen
+
+
+Ook de DFPlayer-bestanden
+Dit vind ik erg belangrijk. We moeten niet in de sketch alleen iets hebben als:
+playTrack(3);
+Een vreemde programmeur heeft dan geen idee wat nummer 3 betekent.
+Beter:
+// DFPlayer:
+// 001 = opstartgeluid
+// 002 = wacht op eerste tik
+// 003 = correcte tik
+// 004 = foutieve tik
+// 005 = code correct / ontgrendeling
+// 006 = leeuwengeluid
+En vervolgens in de documentatie:
+Geluiden
+Bestand	Functie	Wanneer
+001.mp3	Opstartgeluid	Powerbank aangesloten
+002.mp3	Wachtgeluid	Cache wacht op invoer
+003.mp3	Correcte tik	Geldige invoer
+004.mp3	Fout	Verkeerde invoer
+005.mp3	Oplossing	Code volledig correct
+006.mp3	Leeuw	Ontgrendeling
+
+
+Maar hierbij wil ik niet zelf geluiden of teksten verzinnen alsof ze al in onze huidige sketch staan. We moeten eerst de daadwerkelijke huidige sketch bekijken.
+Mijn voorstel
+We maken daarom naast de sketch een bestand:
+software/README.md
+met bijvoorbeeld:
+PROJECT LEEUWENWACHTER
+======================
+
+Firmware documentatie
+Versie: 0.1
+
+1. HARDWARE
+2. PINBEZETTING
+3. BENODIGDE LIBRARIES
+4. OPSTARTSEQUENTIE
+5. OLED-SCHERMEN
+6. LED-GEDRAG
+7. GELUIDEN / DFPLAYER
+8. PIEZO- EN TIKDETECTIE
+9. PUZZELLOGICA
+10. SOLENOID / VERGRENDELING
+11. FOUTAFHANDELING
+12. INSTELLINGEN DIE AANGEPAST KUNNEN WORDEN
+13. TESTMODUS
+14. VEELVOORKOMENDE PROBLEMEN
+Dan heeft een vreemde die over bijvoorbeeld twee jaar de cache moet repareren geen voorkennis van ons gesprek nodig.
+En dit lijkt mij eigenlijk een heel goede volgende stap vóórdat we de sketch definitief maken: ik wil de huidige sketch erbij pakken en daaruit exact beschrijven wat hij nu werkelijk doet. Daarna kunnen we bepalen wat er nog ontbreekt en de code/documentatie verbeteren.
