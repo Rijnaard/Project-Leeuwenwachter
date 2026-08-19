@@ -685,12 +685,12 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Puzzle_Controller_v1.1.kicad_sch",
+        "filename": "..\\..\\GitHub\\Project-Leeuwenwachter\\Kicad\\Puzzle_Controller_v1.1.kicad_sch",
         "name": "Puzzle_Controller.GOED.kicad_sch",
         "uuid": "0daa166a-8872-459b-a171-76a518ae1131"
       }
     ],
-    "used_designators": "#PWR1",
+    "used_designators": "#PWR1,#PWR4-6,C3-4,Q2-3,R1-2,U5",
     "variants": []
   },
   "sheets": [
